@@ -1,1 +1,1 @@
-Welcome to the Dorcas wiki!
+Welcome to the Excelsior wiki!
